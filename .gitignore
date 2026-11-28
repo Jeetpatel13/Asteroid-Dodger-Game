@@ -2,13 +2,9 @@
 bin/
 obj/
 
-# Personal settings
-*.user
+# Visual Studio files
 .vs/
+*.user
 
-
+# macOS
 .DS_Store
-Program.cs
-.csproj 
-.sln
-*.sln
