@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+
+# Personal settings
+*.user
+.vs/
+
+
+.DS_Store
+Program.cs
+.csproj 
+.sln
+*.sln
